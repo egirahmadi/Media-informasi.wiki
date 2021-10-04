@@ -10,3 +10,5 @@ Internet – Teknologi [Informasi](https://www.tudepoin.com/), termasuk [Interne
 Memberi kita perangkat untuk tidur yang nyaman, memasak cepat, dan perjalanan cepat – Singkatnya, sains dan teknologi telah membuat hidup kita lebih mudah. Dengan bantuan benda-benda seperti AC, microwave, dan kendaraan, ilmu pengetahuan dan [Teknologi](https://www.tudepoin.com/category/teknologi) telah membuat proses tidur, memasak, dan perjalanan kita masing-masing menjadi lebih mudah dan lebih cepat!
 
 Ini membantu kita menjalani kehidupan yang lebih baik – Sementara ilmu pengetahuan telah memberikan kontribusi yang signifikan dalam kesehatan dengan memberikan pengobatan untuk berbagai penyakit kronis, teknologi telah menguntungkan kita dalam menerima perawatan tersebut melalui berbagai cara dan perangkat seperti X-ray, mesin scan, perangkat operasi, alat pacu jantung dan lebih banyak! Kami juga diberkati dengan berbagai peralatan olahraga, berbagai aplikasi kesehatan, dokter online, dan hal-hal lain yang membantu kami menjaga kesehatan dan kehidupan yang baik.
+
+Source : https://tudepoin.com/category/berita
